@@ -25,8 +25,8 @@ it starts, so work in this order.
    words:
    - new contacts, and existing ones that will be updated;
    - records that can't be imported, and why;
-   - upcoming booked projects, which get the service's usual client emails;
-   - balances left to pay without an invoice;
+   - upcoming booked projects, which get the service's client emails timed from the session, not those timed from booking;
+   - balances left to pay, which each get a payment link that isn't sent yet;
    - past projects, and past inquiries still open.
 5. **Settle the open questions.**
    - Ask how each status in `unmappedStatuses` maps to inquiry, follow-up, booked or lost.
@@ -39,7 +39,7 @@ it starts, so work in this order.
 7. **Report the result.** Call `get_import_status` until the import finishes, then tell the person:
    - what came in, and what was skipped and why;
    - its notes, such as turning off the old platform's own emails and reminders, confirming marketing consent on
-     the import's page, and sending invoices for balances.
+     the import's page, and sending the payment link for each balance from the project's Payments.
 
 Keep in mind:
 

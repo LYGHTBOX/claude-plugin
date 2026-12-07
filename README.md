@@ -11,7 +11,7 @@ HoneyBook or Dubsado, brings your clients and projects over with their payment h
    make changes.
 3. Ask for what you need, such as "Which sessions do I have next week?"
 
-You can see and end each connection in LYGHTBOX under **Settings → Connected apps**, along with every change it made.
+You can see and end each connection in LYGHTBOX under **Settings → Integrations → AI assistants**, along with every change it made.
 
 ## What it can do
 
@@ -21,7 +21,7 @@ You can see and end each connection in LYGHTBOX under **Settings → Connected a
   message templates, and import contacts and projects from another platform.
 - It doesn't send emails, launch campaigns, publish booking pages or charge anyone: you review its drafts and send
   them in LYGHTBOX. A booked project's automated emails follow its changes, as they would after the same change in
-  LYGHTBOX, and upcoming bookings it imports get their service's emails as usual.
+  LYGHTBOX, and upcoming bookings it imports get their service's emails timed from the session.
 
 ## Data
 
