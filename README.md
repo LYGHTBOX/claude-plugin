@@ -15,13 +15,14 @@ You can see and end each connection in LYGHTBOX under **Settings → Integration
 
 ## What it can do
 
-- Find and read the contacts, projects, bookings, booking pages, campaigns, schedule and client messages your
-  LYGHTBOX role can see.
+- Find and read the contacts, projects and their proposals, bookings, booking pages, gift cards, campaigns, schedule
+  and client messages your LYGHTBOX role can see.
 - With edits allowed: add and update contacts and projects, save email and campaign drafts, prepare booking pages and
   message templates, and import contacts and projects from another platform.
-- It doesn't send emails, launch campaigns, publish booking pages or charge anyone: you review its drafts and send
-  them in LYGHTBOX. A booked project's automated emails follow its changes, as they would after the same change in
-  LYGHTBOX, and upcoming bookings it imports get their service's emails timed from the session.
+- It doesn't send emails or proposals, launch campaigns, publish booking pages, issue gift cards or charge anyone: you
+  review its drafts and send them in LYGHTBOX. A booked project's automated emails follow its changes, as they would
+  after the same change in LYGHTBOX, and upcoming bookings it imports get their service's emails timed from the
+  session.
 
 ## Data
 
