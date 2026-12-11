@@ -1,8 +1,8 @@
 # LYGHTBOX
 
-Work with your LYGHTBOX studio from Claude or ChatGPT. Look up clients, projects and bookings, keep them up to date,
-and prepare emails, campaigns and booking pages for you to review in LYGHTBOX. Moving from another platform, such as
-HoneyBook or Dubsado, brings your clients and projects over with their payment history.
+Work with your LYGHTBOX studio from Claude or ChatGPT. Look up clients, projects and bookings, keep them and the work in
+Fulfillment up to date, and prepare emails, campaigns and booking pages for you to review in LYGHTBOX. Moving from
+another platform, such as HoneyBook or Dubsado, brings your clients and projects over with their payment history.
 
 ## Connect
 
@@ -15,14 +15,15 @@ You can see and end each connection in LYGHTBOX under **Settings → Integration
 
 ## What it can do
 
-- Find and read the contacts, projects and their proposals, bookings, booking pages, gift cards, campaigns, schedule
-  and client messages your LYGHTBOX role can see.
-- With edits allowed: add and update contacts and projects, save email and campaign drafts, prepare booking pages and
+- Find and read the contacts, projects and their proposals, bookings, booking pages, gift cards, campaigns, schedule,
+  work in Fulfillment and client messages your LYGHTBOX role can see.
+- With edits allowed: add and update contacts and projects, keep track of work in Fulfillment (its stage, delivery date,
+  owner, what it's waiting on, comments and checklist), save email and campaign drafts, prepare booking pages and
   message templates, and import contacts and projects from another platform.
-- It doesn't send emails or proposals, launch campaigns, publish booking pages, issue gift cards or charge anyone: you
-  review its drafts and send them in LYGHTBOX. A booked project's automated emails follow its changes, as they would
-  after the same change in LYGHTBOX, and upcoming bookings it imports get their service's emails timed from the
-  session.
+- It doesn't send emails or proposals, deliver or release work, launch campaigns, publish booking pages, issue gift
+  cards or charge anyone: you review its drafts and send them in LYGHTBOX. A booked project's automated emails follow
+  its changes, as they would after the same change in LYGHTBOX, and upcoming bookings it imports get their service's
+  emails timed from the session.
 
 ## Data
 

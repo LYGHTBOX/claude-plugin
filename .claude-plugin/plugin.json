@@ -1,8 +1,8 @@
 {
 	"name": "lyghtbox",
 	"displayName": "LYGHTBOX",
-	"version": "0.1.2",
-	"description": "Look up clients, projects and bookings in your LYGHTBOX studio, keep them up to date, prepare emails, campaigns and booking pages to review, and move your clients and projects over from another platform.",
+	"version": "0.1.3",
+	"description": "Look up clients, projects and bookings in your LYGHTBOX studio, keep them and the work in Fulfillment up to date, prepare emails, campaigns and booking pages to review, and move your clients and projects over from another platform.",
 	"author": {
 		"name": "LYGHTBOX",
 		"url": "https://lyghtbox.com"
@@ -17,6 +17,7 @@
 		"clients",
 		"projects",
 		"bookings",
+		"fulfillment",
 		"booking-pages",
 		"email-campaigns",
 		"import"
